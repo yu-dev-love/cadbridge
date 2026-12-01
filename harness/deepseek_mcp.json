@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cadbridge": {
+      "command": "python",
+      "args": ["-m", "cadbridge.mcp_server"],
+      "env": {
+        "CADBRIDGE_BUDGET": "900"
+      },
+      "description": "SolidWorks + Proteus 自动化：建模、导出、放件、连网、仿真"
+    }
+  }
+}
